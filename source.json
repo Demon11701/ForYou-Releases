@@ -1,0 +1,52 @@
+{
+  "name": "For You Releases",
+  "identifier": "com.foryou.app.source",
+  "sourceURL": "https://raw.githubusercontent.com/Demon11701/ForYou-Releases/main/source.json",
+  "subtitle": "Actualizaciones OTA de For You para SideStore y AltStore",
+  "description": "Feed oficial de lanzamientos de For You (Swift 6, iOS 18+) compatible con SideStore y AltStore.",
+  "iconURL": "https://raw.githubusercontent.com/Demon11701/ForYou-Releases/main/assets/icon.png",
+  "website": "https://github.com/Demon11701/ForYou-Releases",
+  "tintColor": "#E58CA8",
+  "featuredApps": [
+    "com.foryou.app"
+  ],
+  "apps": [
+    {
+      "name": "For You",
+      "bundleIdentifier": "com.foryou.app",
+      "developerName": "Demon11701",
+      "subtitle": "Tu espacio íntimo soft girl para mente, semana y bienestar",
+      "localizedDescription": "Tu espacio íntimo diario en iOS 18+: diario personal con fotos, seguimiento emocional con Swift Charts y detección de patrones reales, Pomodoro con Dynamic Island, hábitos Glow Up, Soft Care, Closet Mood, bienestar cíclico, Color Studio WCAG 2.1, widgets y respaldo JSON.",
+      "iconURL": "https://raw.githubusercontent.com/Demon11701/ForYou-Releases/main/assets/icon.png",
+      "tintColor": "#E58CA8",
+      "category": "lifestyle",
+      "version": "1.0.0",
+      "versionDate": "2026-12-26T06:41:09Z",
+      "versionDescription": "Primer lanzamiento nativo de For You para iOS 18+: diario con fotos, seguimiento emocional con Swift Charts y patrones reales, Pomodoro con Dynamic Island, Glow Up, Soft Care, Closet Mood, bienestar cíclico, Color Studio WCAG 2.1, widgets y respaldo JSON.",
+      "downloadURL": "https://github.com/Demon11701/ForYou-Releases/releases/download/v1.0.0/ForYou.ipa",
+      "size": 4435364,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-26T06:41:09Z",
+          "localizedDescription": "Primer lanzamiento nativo de For You para iOS 18+: diario con fotos, seguimiento emocional con Swift Charts y patrones reales, Pomodoro con Dynamic Island, Glow Up, Soft Care, Closet Mood, bienestar cíclico, Color Studio WCAG 2.1, widgets y respaldo JSON.",
+          "downloadURL": "https://github.com/Demon11701/ForYou-Releases/releases/download/v1.0.0/ForYou.ipa",
+          "size": 4435364,
+          "sha256": "309c2b81d2735cc1931d95c81601672b953e9c8ed71732fbfc22d8db1ee162f5",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "For You usa Face ID para proteger tu espacio íntimo, diario y reflexiones privadas.",
+          "NSPhotoLibraryUsageDescription": "For You accede a tus fotos para guardar recuerdos en tu diario, closet y vision board."
+        }
+      }
+    }
+  ],
+  "news": []
+}
